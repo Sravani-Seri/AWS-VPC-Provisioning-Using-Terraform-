@@ -1,7 +1,5 @@
 # AWS VPC Provisioning Using Terraform  
-## End-to-End Technical Documentation
 
----
 
 ## 1. Executive Summary
 
